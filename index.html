@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArcylTopup - Top Up Game Online Termurah & Tercepat</title>
+    <meta name="description" content="ArcylTopup - Layanan top up game online termurah & tercepat. Top up Mobile Legends, Free Fire, PUBG, Genshin Impact, Valorant dengan proses otomatis 24 jam.">
+    <meta name="keywords" content="top up game, top up mobile legends, diamond murah, top up ff, top up pubg, genshin impact, valorant point">
+    <meta name="author" content="ArcylTopup">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+    
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0a0e17">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <div class="logo-icon">🎮</div>
+                    <div class="logo-text">ARCYLTOPUP</div>
+                </div>
+                <div class="nav-links" id="navLinks">
+                    <a href="#home">Beranda</a>
+                    <a href="#games">Game</a>
+                    <a href="#features">Fitur</a>
+                    <a href="#testimonials">Testimoni</a>
+                    <a href="#payment">Pembayaran</a>
+                    <a href="#contact">Kontak</a>
+                </div>
+                <div class="nav-actions">
+                    <a href="#login" class="btn btn-login">Masuk</a>
+                    <a href="#games" class="btn btn-primary">Top-Up Sekarang</a>
+                    <div class="mobile-menu" id="mobileMenu">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="slogan">Top-up cepat, murah, meriah & terpercaya</div>
+                    <h1>POWER UP YOUR <span>GAME</span></h1>
+                    <p>Layanan top-up game online tercepat dengan proses otomatis dan harga termurah. Dukung permainan Anda dengan ArcylTopup!</p>
+                    <div class="hero-buttons">
+                        <a href="#games" class="btn btn-primary">Top-Up Sekarang</a>
+                        <a href="#features" class="btn btn-secondary">Lihat Fitur</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-graphic">
+                        <div class="game-cons">
+                            <div class="game-con">ML</div>
+                            <div class="game-con">FF</div>
+                            <div class="game-con">PUBG</div>
+                            <div class="game-con">GI</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Games Section -->
+    <section class="section" id="games">
+        <div class="container">
+            <div class="section-title">
+                <h2>Game Populer</h2>
+                <p>Pilih game favorit Anda dan lakukan top-up dengan mudah</p>
+            </div>
+            <div class="games-grid">
+                <!-- Mobile Legends -->
+                <div class="game-card" data-game="mobile-legends">
+                    <div class="game-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile Legends</h3>
+                    <p>Diamond ML</p>
+                    <div class="game-prices">
+                        <span class="price">Rp 1.000</span>
+                        <span class="price">Rp 5.000</span>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                    <button class="btn-game">Pilih</button>
+                </div>
+
+                <!-- Free Fire -->
+                <div class="game-card" data-game="free-fire">
+                    <div class="game-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Free Fire</h3>
+                    <p>Diamond FF</p>
+                    <div class="game-prices">
+                        <span class="price">Rp 1.000</span>
+                        <span class="price">Rp 5.000</span>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                    <button class="btn-game">Pilih</button>
+                </div>
+
+                <!-- PUBG Mobile -->
+                <div class="game-card" data-game="pubg">
+                    <div class="game-icon">
+                        <i class="fas fa-crosshairs"></i>
+                    </div>
+                    <h3>PUBG Mobile</h3>
+                    <p>UC PUBG</p>
+                    <div class="game-prices">
+                        <span class="price">Rp 1.000</span>
+                        <span class="price">Rp 5.000</span>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                    <button class="btn-game">Pilih</button>
+                </div>
+
+                <!-- Genshin Impact -->
+                <div class="game-card" data-game="genshin">
+                    <div class="game-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <h3>Genshin Impact</h3>
+                    <p>Genesis Crystal</p>
+                    <div class="game-prices">
+                        <span class="price">Rp 1.000</span>
+                        <span class="price">Rp 5.000</span>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                    <button class="btn-game">Pilih</button>
+                </div>
+
+                <!-- Valorant -->
+                <div class="game-card" data-game="valorant">
+                    <div class="game-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Valorant</h3>
+                    <p>Valorant Points</p>
+                    <div class="game-prices">
+                        <span class="price">Rp 1.000</span>
+                        <span class="price">Rp 5.000</span>
+                        <span class="price">Rp 10.000</span>
+                    </div>
+                    <button class="btn-game">Pilih</button>
+                </div>
+
+                <!-- Game Lainnya -->
+                <div class="game-card" data-game="others">
+                    <div class="game-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Game Lainnya</h3>
+                    <p>+20 Game Tersedia</p>
+                    <div class="game-prices">
+                        <span class="more-games">Lihat Semua</span>
+                    </div>
+                    <button class="btn-game">Explore</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Keunggulan Kami</h2>
+                <p>Mengapa memilih ArcylTopup untuk kebutuhan top-up game Anda</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Proses Cepat</h3>
+                    <p>Top-up otomatis dalam hitungan detik, tidak perlu menunggu lama</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <h3>Harga Terjangkau</h3>
+                    <p>Harga termurah dibandingkan dengan layanan top-up lainnya</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>100% Aman</h3>
+                    <p>Transaksi terjamin keamanannya dengan sistem enkripsi terbaru</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Customer Service 24/7</h3>
+                    <p>Tim support siap membantu kapan saja Anda membutuhkan</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <h3>Pembayaran Lengkap</h3>
+                    <p>Dukungan QRIS dan semua e-wallet populer di Indonesia</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Status Real-Time</h3>
+                    <p>Pantau status pesanan Anda secara real-time dari dashboard</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Testimoni Pengguna</h2>
+                <p>Apa kata pelanggan tentang layanan ArcylTopup</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Top-up di ArcylTopup sangat cepat! Hanya butuh 1 menit setelah pembayaran, diamond langsung masuk. Recommended banget!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RA</div>
+                        <div class="author-info">
+                            <h4>Rizki Aditya</h4>
+                            <p>Mobile Legends Player</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Harganya lebih murah dari tempat lain, dan prosesnya otomatis. Ga perlu konfirmasi manual lagi. Mantap!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SA</div>
+                        <div class="author-info">
+                            <h4>Sari Andini</h4>
+                            <p>Genshin Impact Player</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Customer servicenya ramah dan responsif. Pernah ada kendala transaksi, langsung dibantu sampai selesai."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">FD</div>
+                        <div class="author-info">
+                            <h4>Fajar Dermawan</h4>
+                            <p>Free Fire Player</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods Section -->
+    <section class="section payment-methods" id="payment">
+        <div class="container">
+            <div class="section-title">
+                <h2>Metode Pembayaran</h2>
+                <p>Bayar dengan metode pembayaran favorit Anda</p>
+            </div>
+            <div class="payment-grid">
+                <div class="payment-item">
+                    <div class="payment-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <span>QRIS</span>
+                </div>
+                <div class="payment-item">
+                    <div class="payment-icon">
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <span>Dana</span>
+                </div>
+                <div class="payment-item">
+                    <div class="payment-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <span>OVO</span>
+                </div>
+                <div class="payment-item">
+                    <div class="payment-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <span>Gopay</span>
+                </div>
+                <div class="payment-item">
+                    <div class="payment-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <span>ShopeePay</span>
+                </div>
+                <div class="payment-item">
+                    <div class="payment-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <span>LinkAja</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Kontak Kami</h2>
+                <p>Butuh bantuan? Hubungi tim support kami</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>support@arcyltopup.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telepon/WA</h4>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Jam Operasional</h4>
+                            <p>24/7 Setiap Hari</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <h4>Follow Kami</h4>
+                    <div class="social-grid">
+                        <a href="https://www.facebook.com/profile.php?id=100093542748971" class="social-link" target="_blank">
+                            <i class="fab fa-facebook-f"></i>
+                            Facebook
+                        </a>
+                        <a href="https://vm.tiktok.com/ZSH3sQaD8g86X-TgAuM/" class="social-link" target="_blank">
+                            <i class="fab fa-tiktok"></i>
+                            TikTok
+                        </a>
+                        <a href="https://www.instagram.com/arcyltopup?igsh=OTY1ZDh2eDRoZjd0" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                            Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>ArcylTopup</h3>
+                    <p>Layanan top-up game online terpercaya dengan proses cepat dan harga terjangkau. Dukung permainan Anda dengan ArcylTopup!</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Layanan</h3>
+                    <ul class="footer-links">
+                        <li><a href="#games">Top Up Game</a></li>
+                        <li><a href="#payment">Metode Bayar</a></li>
+                        <li><a href="#contact">Bantuan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="#privacy">Kebijakan Privasi</a></li>
+                        <li><a href="#terms">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ArcylTopup. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

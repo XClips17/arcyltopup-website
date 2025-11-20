@@ -1,0 +1,16 @@
+{
+  "name": "ArcylTopup - Top Up Game Online",
+  "short_name": "ArcylTopup",
+  "description": "Layanan top up game online termurah & tercepat",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e17",
+  "theme_color": "#ff6b35",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
